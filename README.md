@@ -19,8 +19,8 @@
 
 ## Результат выполнения
 
-![Результат работы программы](<img width="1366" height="768" alt="Screenshot (4)" src="https://github.com/user-attachments/assets/43962dd0-b1ff-4cf4-a0f8-6c46f9ed76bd" />
-)
+![Результат работы программы](screenshots/FlightTestResult.png)
+
 
 ## Запуск
 
